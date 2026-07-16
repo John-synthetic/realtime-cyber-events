@@ -1,0 +1,6 @@
+{"event_id":"evt-100","user_id":"u-1001","event_type":"lab_started","event_time":"2026-07-15T12:00:00Z","ingestion_time":"2026-07-15T12:00:02Z","source":"lab-api","payload":{"lab_id":"lab-7","region":"us-central1"}}
+{"event_id":"evt-101","user_id":"u-1001","event_type":"flag_submitted","event_time":"2026-07-15T12:14:00Z","ingestion_time":"2026-07-15T12:14:03Z","source":"challenge-api","payload":{"challenge_id":"ch-88","accepted":true}}
+{"event_id":"evt-101","user_id":"u-1001","event_type":"flag_submitted","event_time":"2026-07-15T12:14:00Z","ingestion_time":"2026-07-15T12:14:03Z","source":"challenge-api","payload":{"challenge_id":"ch-88","accepted":true}}
+{"event_id":"evt-102","user_id":"u-1002","event_type":"challenge_completed","event_time":"2026-07-15T11:00:00Z","ingestion_time":"2026-07-15T12:00:00Z","source":"challenge-api","payload":{"challenge_id":"ch-91"}}
+{"event_id":"evt-103","user_id":"","event_type":"lab_started","event_time":"2026-07-15T12:00:00Z","ingestion_time":"2026-07-15T12:00:01Z","source":"lab-api","payload":{"lab_id":"lab-8"}}
+{not-valid-json
